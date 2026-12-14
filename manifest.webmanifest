@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Diet & Weight Tracker",
+  "short_name": "Diet Tracker",
+  "description": "Daily vegetarian diet checklist, weekly and monthly insights, and weight tracking.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f7fb",
+  "theme_color": "#24527a",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
